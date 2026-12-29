@@ -36,9 +36,9 @@ One page per item, three lines of substance: what it was, what I did, what I too
 | Assistant | DFIR | 26 Dec 2026 | Completed. Solution not published while the Sherlock is active |
 | FortySeven-2 | Malware Analysis | 26 Dec 2026 | Completed. Solution not published while the Sherlock is active |
 | CincoDeTiburon | DFIR | 25 Dec 2026 | Completed. Solution not published while the Sherlock is active |
-| MangoBleed | DFIR | 29 Dec 2026 | Completed. Writeup not written yet |
+| [MangoBleed](sherlock-mangobleed.md) | DFIR | 29 Dec 2026 | Case summary, no walkthrough |
 
-HTB unlocks writeups when a Sherlock is retired. Assistant, FortySeven-2 and CincoDeTiburon are still active, so there is no solution here for them, only the fact that I finished them. I will add their pages once HTB retires them.
+HTB unlocks writeups when a Sherlock is retired. Assistant, FortySeven-2 and CincoDeTiburon are still active, so there is no solution here for them, only the fact that I finished them. I will add their pages once HTB retires them. MangoBleed is retired, but the page above is a case summary only, because I did not write up my notes from it.
 
 ## Why so short
 
