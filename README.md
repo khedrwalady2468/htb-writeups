@@ -4,9 +4,11 @@ Short notes on what I have finished on Hack The Box: HTB Academy modules and She
 
 One page per item, three lines of substance: what it was, what I did, what I took away. Not full walkthroughs. I keep them short so they are useful when I revise, and readable to anyone else.
 
+Only content HTB allows to be published is in here: Tier 0 Academy modules, and Sherlocks that HTB has retired. Everything else stays in my own notes.
+
 ## HTB Academy
 
-13 modules completed. Junior Cybersecurity Analyst path in progress.
+13 modules completed. Junior Cybersecurity Analyst path in progress. Eleven of them are Tier 0 modules and have a page here; the two paid ones are not published.
 
 | Module | Level | Finished | Notes |
 |---|---|---|---|
@@ -21,24 +23,24 @@ One page per item, three lines of substance: what it was, what I did, what I too
 | [Introduction to Bash Scripting](academy-introduction-to-bash-scripting.md) | Easy | 26 Nov 2026 | Automating work on Linux |
 | [Introduction to Python 3](academy-introduction-to-python-3.md) | Easy | 7 Dec 2026 | Scripts, sockets, a simple bind shell |
 | [JavaScript Deobfuscation](academy-javascript-deobfuscation.md) | Easy | 3 Dec 2026 | Unpacking obfuscated scripts |
-| [Network Enumeration with Nmap](academy-network-enumeration-with-nmap.md) | Easy | 16 Oct 2026 | Scanning and evasion |
-| [Hacking WordPress](academy-hacking-wordpress.md) | Easy | 4 Aug 2026 | Enumeration to code execution |
+| Network Enumeration with Nmap | Easy | 16 Oct 2026 | Paid module, notes kept private |
+| Hacking WordPress | Easy | 4 Aug 2026 | Paid module, notes kept private |
 
 ## Sherlocks
 
-7 completed.
+7 completed. Three of them are retired and have a page here. The other four are still active, so there is no solution for them in this repo, only the fact that I finished them.
 
 | Sherlock | Category | Finished | Notes |
 |---|---|---|---|
 | [Brutus](sherlock-brutus.md) | DFIR | 3 Sep 2026 | SSH brute force, then persistence |
-| [PhantomRing](sherlock-phantomring.md) | Malware Analysis | 5 Sep 2026 | Static analysis of a Linux implant |
 | [SSHole](sherlock-sshole.md) | DFIR | 26 Dec 2026 | Compromised jumpbox, auth.log |
+| [MangoBleed](sherlock-mangobleed.md) | DFIR | 29 Dec 2026 | Case summary, no walkthrough |
+| PhantomRing | Malware Analysis | 5 Sep 2026 | Completed. Solution not published while the Sherlock is active |
 | Assistant | DFIR | 26 Dec 2026 | Completed. Solution not published while the Sherlock is active |
 | FortySeven-2 | Malware Analysis | 26 Dec 2026 | Completed. Solution not published while the Sherlock is active |
 | CincoDeTiburon | DFIR | 25 Dec 2026 | Completed. Solution not published while the Sherlock is active |
-| [MangoBleed](sherlock-mangobleed.md) | DFIR | 29 Dec 2026 | Case summary, no walkthrough |
 
-HTB unlocks writeups when a Sherlock is retired. Assistant, FortySeven-2 and CincoDeTiburon are still active, so there is no solution here for them, only the fact that I finished them. I will add their pages once HTB retires them. MangoBleed is retired, but the page above is a case summary only, because I did not write up my notes from it.
+HTB publishes writeups only for retired content. PhantomRing, Assistant, FortySeven-2 and CincoDeTiburon are still active, so they are listed here and nothing else. I will add their pages once HTB retires them. MangoBleed is retired, but its page is a case summary only, because I never wrote up my notes from it.
 
 ## Why so short
 
